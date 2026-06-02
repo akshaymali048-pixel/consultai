@@ -1,0 +1,975 @@
+{
+  "generated_at": "2026-06-01T14:32:43.912597+00:00",
+  "execution_mode": "llm",
+  "llm_provider": "stub",
+  "llm_model": "stub-v1",
+  "graph_version": "v2-phase2-discovery",
+  "scenario_count": 20,
+  "summary": {
+    "avg_planner_score": 4.66,
+    "avg_ba_score": 4.62,
+    "avg_architect_score": 4.74,
+    "artifact_validation_success_pct": 100.0,
+    "total_cost_usd": "0.000000",
+    "total_tokens": 0,
+    "total_execution_time_ms": 1675,
+    "stub_pattern_scenarios": 20
+  },
+  "approval": {
+    "planner_avg_ge_4": true,
+    "ba_avg_ge_4": true,
+    "architect_avg_ge_4": true,
+    "artifact_validation_ge_95": true,
+    "prompt_issues_documented": true,
+    "cost_profile_documented": true,
+    "live_llm_validated": false,
+    "specialist_agents_approved": false
+  },
+  "issue_patterns": {
+    "planner": {},
+    "business_analyst": {},
+    "system_architect": {}
+  },
+  "scenarios": [
+    {
+      "scenario_id": "food_delivery",
+      "title": "CampusBite Food Delivery",
+      "run_id": "22ef86e1-d762-4059-810d-82429e0d4b83",
+      "status": "completed",
+      "execution_time_ms": 178,
+      "total_tokens": 0,
+      "total_cost_usd": "0.000000",
+      "agent_usage": {
+        "planner": {
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "estimated_cost_usd": "0.000000",
+          "execution_time_ms": 65,
+          "model_name": "stub-v1",
+          "provider": "stub"
+        },
+        "business_analyst": {
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "estimated_cost_usd": "0.000000",
+          "execution_time_ms": 3,
+          "model_name": "stub-v1",
+          "provider": "stub"
+        },
+        "system_architect": {
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "estimated_cost_usd": "0.000000",
+          "execution_time_ms": 2,
+          "model_name": "stub-v1",
+          "provider": "stub"
+        }
+      },
+      "planner_quality_score": 4.8,
+      "ba_quality_score": 4.76,
+      "architect_quality_score": 4.88,
+      "planner_issues": [],
+      "ba_issues": [],
+      "architect_issues": [],
+      "schema_validation_ok": true,
+      "artifacts_ok": true,
+      "stub_pattern_detected": true
+    },
+    {
+      "scenario_id": "hospital_mgmt",
+      "title": "CareFlow Hospital Management",
+      "run_id": "bfdb7686-bbb1-4224-bc6e-98cdcb8128a3",
+      "status": "completed",
+      "execution_time_ms": 70,
+      "total_tokens": 0,
+      "total_cost_usd": "0.000000",
+      "agent_usage": {
+        "planner": {
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "estimated_cost_usd": "0.000000",
+          "execution_time_ms": 1,
+          "model_name": "stub-v1",
+          "provider": "stub"
+        },
+        "business_analyst": {
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "estimated_cost_usd": "0.000000",
+          "execution_time_ms": 2,
+          "model_name": "stub-v1",
+          "provider": "stub"
+        },
+        "system_architect": {
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "estimated_cost_usd": "0.000000",
+          "execution_time_ms": 2,
+          "model_name": "stub-v1",
+          "provider": "stub"
+        }
+      },
+      "planner_quality_score": 4.33,
+      "ba_quality_score": 4.29,
+      "architect_quality_score": 4.41,
+      "planner_issues": [],
+      "ba_issues": [],
+      "architect_issues": [],
+      "schema_validation_ok": true,
+      "artifacts_ok": true,
+      "stub_pattern_detected": true
+    },
+    {
+      "scenario_id": "lms_platform",
+      "title": "LearnSphere LMS",
+      "run_id": "09e1755d-dddf-4400-80da-5dc182edae58",
+      "status": "completed",
+      "execution_time_ms": 72,
+      "total_tokens": 0,
+      "total_cost_usd": "0.000000",
+      "agent_usage": {
+        "planner": {
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "estimated_cost_usd": "0.000000",
+          "execution_time_ms": 2,
+          "model_name": "stub-v1",
+          "provider": "stub"
+        },
+        "business_analyst": {
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "estimated_cost_usd": "0.000000",
+          "execution_time_ms": 2,
+          "model_name": "stub-v1",
+          "provider": "stub"
+        },
+        "system_architect": {
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "estimated_cost_usd": "0.000000",
+          "execution_time_ms": 2,
+          "model_name": "stub-v1",
+          "provider": "stub"
+        }
+      },
+      "planner_quality_score": 4.8,
+      "ba_quality_score": 4.76,
+      "architect_quality_score": 4.88,
+      "planner_issues": [],
+      "ba_issues": [],
+      "architect_issues": [],
+      "schema_validation_ok": true,
+      "artifacts_ok": true,
+      "stub_pattern_detected": true
+    },
+    {
+      "scenario_id": "crm_saas",
+      "title": "PipelineHQ CRM",
+      "run_id": "0437577e-343e-4c05-aa80-d3f3de6890be",
+      "status": "completed",
+      "execution_time_ms": 89,
+      "total_tokens": 0,
+      "total_cost_usd": "0.000000",
+      "agent_usage": {
+        "planner": {
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "estimated_cost_usd": "0.000000",
+          "execution_time_ms": 1,
+          "model_name": "stub-v1",
+          "provider": "stub"
+        },
+        "business_analyst": {
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "estimated_cost_usd": "0.000000",
+          "execution_time_ms": 3,
+          "model_name": "stub-v1",
+          "provider": "stub"
+        },
+        "system_architect": {
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "estimated_cost_usd": "0.000000",
+          "execution_time_ms": 2,
+          "model_name": "stub-v1",
+          "provider": "stub"
+        }
+      },
+      "planner_quality_score": 4.8,
+      "ba_quality_score": 4.76,
+      "architect_quality_score": 4.88,
+      "planner_issues": [],
+      "ba_issues": [],
+      "architect_issues": [],
+      "schema_validation_ok": true,
+      "artifacts_ok": true,
+      "stub_pattern_detected": true
+    },
+    {
+      "scenario_id": "expense_saas",
+      "title": "SpendPilot Expense Tracking",
+      "run_id": "e8480c61-2bd0-4063-907e-c4b8587b34e0",
+      "status": "completed",
+      "execution_time_ms": 84,
+      "total_tokens": 0,
+      "total_cost_usd": "0.000000",
+      "agent_usage": {
+        "planner": {
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "estimated_cost_usd": "0.000000",
+          "execution_time_ms": 4,
+          "model_name": "stub-v1",
+          "provider": "stub"
+        },
+        "business_analyst": {
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "estimated_cost_usd": "0.000000",
+          "execution_time_ms": 3,
+          "model_name": "stub-v1",
+          "provider": "stub"
+        },
+        "system_architect": {
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "estimated_cost_usd": "0.000000",
+          "execution_time_ms": 2,
+          "model_name": "stub-v1",
+          "provider": "stub"
+        }
+      },
+      "planner_quality_score": 4.8,
+      "ba_quality_score": 4.76,
+      "architect_quality_score": 4.88,
+      "planner_issues": [],
+      "ba_issues": [],
+      "architect_issues": [],
+      "schema_validation_ok": true,
+      "artifacts_ok": true,
+      "stub_pattern_detected": true
+    },
+    {
+      "scenario_id": "ecommerce_marketplace",
+      "title": "ShopNest E-Commerce Marketplace",
+      "run_id": "66eec698-de55-4f99-a6b8-0d3a7204cbbc",
+      "status": "completed",
+      "execution_time_ms": 71,
+      "total_tokens": 0,
+      "total_cost_usd": "0.000000",
+      "agent_usage": {
+        "planner": {
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "estimated_cost_usd": "0.000000",
+          "execution_time_ms": 2,
+          "model_name": "stub-v1",
+          "provider": "stub"
+        },
+        "business_analyst": {
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "estimated_cost_usd": "0.000000",
+          "execution_time_ms": 2,
+          "model_name": "stub-v1",
+          "provider": "stub"
+        },
+        "system_architect": {
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "estimated_cost_usd": "0.000000",
+          "execution_time_ms": 2,
+          "model_name": "stub-v1",
+          "provider": "stub"
+        }
+      },
+      "planner_quality_score": 4.8,
+      "ba_quality_score": 4.76,
+      "architect_quality_score": 4.88,
+      "planner_issues": [],
+      "ba_issues": [],
+      "architect_issues": [],
+      "schema_validation_ok": true,
+      "artifacts_ok": true,
+      "stub_pattern_detected": true
+    },
+    {
+      "scenario_id": "real_estate",
+      "title": "HomeKey Real Estate Portal",
+      "run_id": "ef9a027c-cc04-4b45-b657-16d2d4e32c27",
+      "status": "completed",
+      "execution_time_ms": 70,
+      "total_tokens": 0,
+      "total_cost_usd": "0.000000",
+      "agent_usage": {
+        "planner": {
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "estimated_cost_usd": "0.000000",
+          "execution_time_ms": 1,
+          "model_name": "stub-v1",
+          "provider": "stub"
+        },
+        "business_analyst": {
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "estimated_cost_usd": "0.000000",
+          "execution_time_ms": 2,
+          "model_name": "stub-v1",
+          "provider": "stub"
+        },
+        "system_architect": {
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "estimated_cost_usd": "0.000000",
+          "execution_time_ms": 2,
+          "model_name": "stub-v1",
+          "provider": "stub"
+        }
+      },
+      "planner_quality_score": 4.8,
+      "ba_quality_score": 4.76,
+      "architect_quality_score": 4.88,
+      "planner_issues": [],
+      "ba_issues": [],
+      "architect_issues": [],
+      "schema_validation_ok": true,
+      "artifacts_ok": true,
+      "stub_pattern_detected": true
+    },
+    {
+      "scenario_id": "fitness_tracker",
+      "title": "FitPulse Fitness Tracker",
+      "run_id": "e303f0f9-9d59-452f-a33d-41ad4d22bc96",
+      "status": "completed",
+      "execution_time_ms": 72,
+      "total_tokens": 0,
+      "total_cost_usd": "0.000000",
+      "agent_usage": {
+        "planner": {
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "estimated_cost_usd": "0.000000",
+          "execution_time_ms": 1,
+          "model_name": "stub-v1",
+          "provider": "stub"
+        },
+        "business_analyst": {
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "estimated_cost_usd": "0.000000",
+          "execution_time_ms": 2,
+          "model_name": "stub-v1",
+          "provider": "stub"
+        },
+        "system_architect": {
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "estimated_cost_usd": "0.000000",
+          "execution_time_ms": 2,
+          "model_name": "stub-v1",
+          "provider": "stub"
+        }
+      },
+      "planner_quality_score": 4.57,
+      "ba_quality_score": 4.53,
+      "architect_quality_score": 4.65,
+      "planner_issues": [],
+      "ba_issues": [],
+      "architect_issues": [],
+      "schema_validation_ok": true,
+      "artifacts_ok": true,
+      "stub_pattern_detected": true
+    },
+    {
+      "scenario_id": "event_ticketing",
+      "title": "TicketWave Event Platform",
+      "run_id": "8eeb6d2b-61f9-49d5-a04e-b4437c0090f0",
+      "status": "completed",
+      "execution_time_ms": 82,
+      "total_tokens": 0,
+      "total_cost_usd": "0.000000",
+      "agent_usage": {
+        "planner": {
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "estimated_cost_usd": "0.000000",
+          "execution_time_ms": 2,
+          "model_name": "stub-v1",
+          "provider": "stub"
+        },
+        "business_analyst": {
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "estimated_cost_usd": "0.000000",
+          "execution_time_ms": 2,
+          "model_name": "stub-v1",
+          "provider": "stub"
+        },
+        "system_architect": {
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "estimated_cost_usd": "0.000000",
+          "execution_time_ms": 2,
+          "model_name": "stub-v1",
+          "provider": "stub"
+        }
+      },
+      "planner_quality_score": 4.8,
+      "ba_quality_score": 4.76,
+      "architect_quality_score": 4.88,
+      "planner_issues": [],
+      "ba_issues": [],
+      "architect_issues": [],
+      "schema_validation_ok": true,
+      "artifacts_ok": true,
+      "stub_pattern_detected": true
+    },
+    {
+      "scenario_id": "warehouse_wms",
+      "title": "StockWise Warehouse WMS",
+      "run_id": "8d6daeef-189a-40df-b16f-62a98155b797",
+      "status": "completed",
+      "execution_time_ms": 71,
+      "total_tokens": 0,
+      "total_cost_usd": "0.000000",
+      "agent_usage": {
+        "planner": {
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "estimated_cost_usd": "0.000000",
+          "execution_time_ms": 2,
+          "model_name": "stub-v1",
+          "provider": "stub"
+        },
+        "business_analyst": {
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "estimated_cost_usd": "0.000000",
+          "execution_time_ms": 2,
+          "model_name": "stub-v1",
+          "provider": "stub"
+        },
+        "system_architect": {
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "estimated_cost_usd": "0.000000",
+          "execution_time_ms": 3,
+          "model_name": "stub-v1",
+          "provider": "stub"
+        }
+      },
+      "planner_quality_score": 4.8,
+      "ba_quality_score": 4.76,
+      "architect_quality_score": 4.88,
+      "planner_issues": [],
+      "ba_issues": [],
+      "architect_issues": [],
+      "schema_validation_ok": true,
+      "artifacts_ok": true,
+      "stub_pattern_detected": true
+    },
+    {
+      "scenario_id": "legal_case_mgmt",
+      "title": "CaseVault Legal Practice",
+      "run_id": "1d379daa-27c8-45ce-9459-52a400db1f9c",
+      "status": "completed",
+      "execution_time_ms": 120,
+      "total_tokens": 0,
+      "total_cost_usd": "0.000000",
+      "agent_usage": {
+        "planner": {
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "estimated_cost_usd": "0.000000",
+          "execution_time_ms": 2,
+          "model_name": "stub-v1",
+          "provider": "stub"
+        },
+        "business_analyst": {
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "estimated_cost_usd": "0.000000",
+          "execution_time_ms": 2,
+          "model_name": "stub-v1",
+          "provider": "stub"
+        },
+        "system_architect": {
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "estimated_cost_usd": "0.000000",
+          "execution_time_ms": 2,
+          "model_name": "stub-v1",
+          "provider": "stub"
+        }
+      },
+      "planner_quality_score": 4.8,
+      "ba_quality_score": 4.76,
+      "architect_quality_score": 4.88,
+      "planner_issues": [],
+      "ba_issues": [],
+      "architect_issues": [],
+      "schema_validation_ok": true,
+      "artifacts_ok": true,
+      "stub_pattern_detected": true
+    },
+    {
+      "scenario_id": "pet_grooming",
+      "title": "PawSchedule Grooming Booking",
+      "run_id": "1b45c593-a8be-4684-8444-2d4df8052765",
+      "status": "completed",
+      "execution_time_ms": 68,
+      "total_tokens": 0,
+      "total_cost_usd": "0.000000",
+      "agent_usage": {
+        "planner": {
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "estimated_cost_usd": "0.000000",
+          "execution_time_ms": 2,
+          "model_name": "stub-v1",
+          "provider": "stub"
+        },
+        "business_analyst": {
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "estimated_cost_usd": "0.000000",
+          "execution_time_ms": 2,
+          "model_name": "stub-v1",
+          "provider": "stub"
+        },
+        "system_architect": {
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "estimated_cost_usd": "0.000000",
+          "execution_time_ms": 2,
+          "model_name": "stub-v1",
+          "provider": "stub"
+        }
+      },
+      "planner_quality_score": 4.57,
+      "ba_quality_score": 4.53,
+      "architect_quality_score": 4.65,
+      "planner_issues": [],
+      "ba_issues": [],
+      "architect_issues": [],
+      "schema_validation_ok": true,
+      "artifacts_ok": true,
+      "stub_pattern_detected": true
+    },
+    {
+      "scenario_id": "freelancer_marketplace",
+      "title": "GigBridge Freelancer Marketplace",
+      "run_id": "561a9f2d-8420-4cfb-80ed-6f295ec593d9",
+      "status": "completed",
+      "execution_time_ms": 70,
+      "total_tokens": 0,
+      "total_cost_usd": "0.000000",
+      "agent_usage": {
+        "planner": {
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "estimated_cost_usd": "0.000000",
+          "execution_time_ms": 2,
+          "model_name": "stub-v1",
+          "provider": "stub"
+        },
+        "business_analyst": {
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "estimated_cost_usd": "0.000000",
+          "execution_time_ms": 2,
+          "model_name": "stub-v1",
+          "provider": "stub"
+        },
+        "system_architect": {
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "estimated_cost_usd": "0.000000",
+          "execution_time_ms": 2,
+          "model_name": "stub-v1",
+          "provider": "stub"
+        }
+      },
+      "planner_quality_score": 4.57,
+      "ba_quality_score": 4.53,
+      "architect_quality_score": 4.65,
+      "planner_issues": [],
+      "ba_issues": [],
+      "architect_issues": [],
+      "schema_validation_ok": true,
+      "artifacts_ok": true,
+      "stub_pattern_detected": true
+    },
+    {
+      "scenario_id": "carbon_tracker",
+      "title": "GreenTrace Carbon Tracker",
+      "run_id": "e9faffe8-42a8-41c3-9541-e1057c19c453",
+      "status": "completed",
+      "execution_time_ms": 97,
+      "total_tokens": 0,
+      "total_cost_usd": "0.000000",
+      "agent_usage": {
+        "planner": {
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "estimated_cost_usd": "0.000000",
+          "execution_time_ms": 2,
+          "model_name": "stub-v1",
+          "provider": "stub"
+        },
+        "business_analyst": {
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "estimated_cost_usd": "0.000000",
+          "execution_time_ms": 2,
+          "model_name": "stub-v1",
+          "provider": "stub"
+        },
+        "system_architect": {
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "estimated_cost_usd": "0.000000",
+          "execution_time_ms": 2,
+          "model_name": "stub-v1",
+          "provider": "stub"
+        }
+      },
+      "planner_quality_score": 4.57,
+      "ba_quality_score": 4.53,
+      "architect_quality_score": 4.65,
+      "planner_issues": [],
+      "ba_issues": [],
+      "architect_issues": [],
+      "schema_validation_ok": true,
+      "artifacts_ok": true,
+      "stub_pattern_detected": true
+    },
+    {
+      "scenario_id": "community_church",
+      "title": "FaithHub Community Management",
+      "run_id": "6cf6a62b-32f6-4bd1-992f-39a8eef0bdff",
+      "status": "completed",
+      "execution_time_ms": 73,
+      "total_tokens": 0,
+      "total_cost_usd": "0.000000",
+      "agent_usage": {
+        "planner": {
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "estimated_cost_usd": "0.000000",
+          "execution_time_ms": 1,
+          "model_name": "stub-v1",
+          "provider": "stub"
+        },
+        "business_analyst": {
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "estimated_cost_usd": "0.000000",
+          "execution_time_ms": 2,
+          "model_name": "stub-v1",
+          "provider": "stub"
+        },
+        "system_architect": {
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "estimated_cost_usd": "0.000000",
+          "execution_time_ms": 2,
+          "model_name": "stub-v1",
+          "provider": "stub"
+        }
+      },
+      "planner_quality_score": 4.8,
+      "ba_quality_score": 4.76,
+      "architect_quality_score": 4.88,
+      "planner_issues": [],
+      "ba_issues": [],
+      "architect_issues": [],
+      "schema_validation_ok": true,
+      "artifacts_ok": true,
+      "stub_pattern_detected": true
+    },
+    {
+      "scenario_id": "restaurant_pos",
+      "title": "TableFlow Restaurant POS",
+      "run_id": "5117da07-cb5d-4348-90ec-3428e3c1c61e",
+      "status": "completed",
+      "execution_time_ms": 77,
+      "total_tokens": 0,
+      "total_cost_usd": "0.000000",
+      "agent_usage": {
+        "planner": {
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "estimated_cost_usd": "0.000000",
+          "execution_time_ms": 1,
+          "model_name": "stub-v1",
+          "provider": "stub"
+        },
+        "business_analyst": {
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "estimated_cost_usd": "0.000000",
+          "execution_time_ms": 2,
+          "model_name": "stub-v1",
+          "provider": "stub"
+        },
+        "system_architect": {
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "estimated_cost_usd": "0.000000",
+          "execution_time_ms": 2,
+          "model_name": "stub-v1",
+          "provider": "stub"
+        }
+      },
+      "planner_quality_score": 4.8,
+      "ba_quality_score": 4.76,
+      "architect_quality_score": 4.88,
+      "planner_issues": [],
+      "ba_issues": [],
+      "architect_issues": [],
+      "schema_validation_ok": true,
+      "artifacts_ok": true,
+      "stub_pattern_detected": true
+    },
+    {
+      "scenario_id": "iot_smart_home",
+      "title": "HomeLink IoT Hub",
+      "run_id": "7c79c126-f995-49d3-9624-2d6dbea244d4",
+      "status": "completed",
+      "execution_time_ms": 73,
+      "total_tokens": 0,
+      "total_cost_usd": "0.000000",
+      "agent_usage": {
+        "planner": {
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "estimated_cost_usd": "0.000000",
+          "execution_time_ms": 2,
+          "model_name": "stub-v1",
+          "provider": "stub"
+        },
+        "business_analyst": {
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "estimated_cost_usd": "0.000000",
+          "execution_time_ms": 2,
+          "model_name": "stub-v1",
+          "provider": "stub"
+        },
+        "system_architect": {
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "estimated_cost_usd": "0.000000",
+          "execution_time_ms": 2,
+          "model_name": "stub-v1",
+          "provider": "stub"
+        }
+      },
+      "planner_quality_score": 4.57,
+      "ba_quality_score": 4.53,
+      "architect_quality_score": 4.65,
+      "planner_issues": [],
+      "ba_issues": [],
+      "architect_issues": [],
+      "schema_validation_ok": true,
+      "artifacts_ok": true,
+      "stub_pattern_detected": true
+    },
+    {
+      "scenario_id": "podcast_hosting",
+      "title": "CastHost Podcast Platform",
+      "run_id": "27ada115-c722-4982-b4e0-ec1168ac3ee9",
+      "status": "completed",
+      "execution_time_ms": 80,
+      "total_tokens": 0,
+      "total_cost_usd": "0.000000",
+      "agent_usage": {
+        "planner": {
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "estimated_cost_usd": "0.000000",
+          "execution_time_ms": 4,
+          "model_name": "stub-v1",
+          "provider": "stub"
+        },
+        "business_analyst": {
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "estimated_cost_usd": "0.000000",
+          "execution_time_ms": 2,
+          "model_name": "stub-v1",
+          "provider": "stub"
+        },
+        "system_architect": {
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "estimated_cost_usd": "0.000000",
+          "execution_time_ms": 2,
+          "model_name": "stub-v1",
+          "provider": "stub"
+        }
+      },
+      "planner_quality_score": 4.33,
+      "ba_quality_score": 4.29,
+      "architect_quality_score": 4.41,
+      "planner_issues": [],
+      "ba_issues": [],
+      "architect_issues": [],
+      "schema_validation_ok": true,
+      "artifacts_ok": true,
+      "stub_pattern_detected": true
+    },
+    {
+      "scenario_id": "car_rental",
+      "title": "DriveNow Car Rental Aggregator",
+      "run_id": "076c8ad8-c8f1-4be4-8392-e84a51e43ddf",
+      "status": "completed",
+      "execution_time_ms": 73,
+      "total_tokens": 0,
+      "total_cost_usd": "0.000000",
+      "agent_usage": {
+        "planner": {
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "estimated_cost_usd": "0.000000",
+          "execution_time_ms": 2,
+          "model_name": "stub-v1",
+          "provider": "stub"
+        },
+        "business_analyst": {
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "estimated_cost_usd": "0.000000",
+          "execution_time_ms": 2,
+          "model_name": "stub-v1",
+          "provider": "stub"
+        },
+        "system_architect": {
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "estimated_cost_usd": "0.000000",
+          "execution_time_ms": 2,
+          "model_name": "stub-v1",
+          "provider": "stub"
+        }
+      },
+      "planner_quality_score": 4.57,
+      "ba_quality_score": 4.53,
+      "architect_quality_score": 4.65,
+      "planner_issues": [],
+      "ba_issues": [],
+      "architect_issues": [],
+      "schema_validation_ok": true,
+      "artifacts_ok": true,
+      "stub_pattern_detected": true
+    },
+    {
+      "scenario_id": "teletherapy",
+      "title": "MindWell Teletherapy Platform",
+      "run_id": "bba2d2ca-1abe-474c-9e22-c8f9f7fad724",
+      "status": "completed",
+      "execution_time_ms": 85,
+      "total_tokens": 0,
+      "total_cost_usd": "0.000000",
+      "agent_usage": {
+        "planner": {
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "estimated_cost_usd": "0.000000",
+          "execution_time_ms": 2,
+          "model_name": "stub-v1",
+          "provider": "stub"
+        },
+        "business_analyst": {
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "estimated_cost_usd": "0.000000",
+          "execution_time_ms": 2,
+          "model_name": "stub-v1",
+          "provider": "stub"
+        },
+        "system_architect": {
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "estimated_cost_usd": "0.000000",
+          "execution_time_ms": 2,
+          "model_name": "stub-v1",
+          "provider": "stub"
+        }
+      },
+      "planner_quality_score": 4.33,
+      "ba_quality_score": 4.29,
+      "architect_quality_score": 4.41,
+      "planner_issues": [],
+      "ba_issues": [],
+      "architect_issues": [],
+      "schema_validation_ok": true,
+      "artifacts_ok": true,
+      "stub_pattern_detected": true
+    }
+  ]
+}

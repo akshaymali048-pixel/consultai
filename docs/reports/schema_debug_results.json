@@ -1,0 +1,770 @@
+{
+  "generated_at": "2026-06-01T16:20:13.043406+00:00",
+  "model": "gpt-4o-mini",
+  "prompt_version": "1.2.0",
+  "validation_rate_pct": 100.0,
+  "per_agent_validation_pct": {
+    "planner": 100.0,
+    "business_analyst": 100.0,
+    "system_architect": 100.0
+  },
+  "scenarios": [
+    {
+      "scenario_id": "food_delivery",
+      "title": "CampusBite Food Delivery",
+      "model": "gpt-4o-mini",
+      "planner": {
+        "execute_ok": true,
+        "execute_error": null,
+        "raw_llm_response": "{\n  \"project_classification\": {\n    \"project_type\": \"b2c_saas\",\n    \"domain\": \"food_delivery\",\n    \"target_audience\": \"students\",\n    \"delivery_model\": \"saas\"\n  },\n  \"complexity_assessment\": {\n    \"tier\": \"high\",\n    \"drivers\": [\"peak traffic\", \"payment split\"],\n    \"estimated_effort_band\": \"12-16 weeks\"\n  },\n  \"domain_analysis\": {\n    \"industry\": \"hospitality_tech\",\n    \"regulatory_notes\": [],\n    \"integration_landscape\": [\"payments\", \"meal plans\"]\n  },\n  \"consultation_plan\": {\n    \"objectives\": [\"Define MVP\", \"Identify key features\", \"Establish partnerships with restaurants\"],\n    \"phases\": [\"Phase 1: Discovery\", \"Phase 2: Design\", \"Phase 3: Development\"],\n    \"deliverables\": [\"Business Requirements Document\", \"Prototype\", \"Technical Specifications\"],\n    \"constraints\": [\"Must support peak lunch rush traffic\", \"Mobile-first UX\"]\n  },\n  \"shared_context\": {\n    \"vocabulary\": {},\n    \"assumptions\": [\"Students prefer mobile solutions\", \"Group ordering will increase user engagement\"],\n    \"technical_constraints\": [\"Real-time delivery tracking\", \"Integration with campus dining systems\"],\n    \"nfr_hints\": [\"99.9% uptime\", \"Fast response times\"],\n    \"glossary\": {}\n  },\n  \"missing_information\": [\"Details on local restaurant partnerships\", \"Specific regulatory requirements for food delivery\"],\n  \"planning_metadata\": {}\n}",
+        "token_usage": {
+          "provider": "openai",
+          "model_name": "gpt-4o-mini",
+          "prompt_tokens": 1411,
+          "completion_tokens": 323,
+          "total_tokens": 1734
+        },
+        "parse_ok": true,
+        "parse_error": null,
+        "parsed_json": {
+          "project_classification": {
+            "project_type": "b2c_saas",
+            "domain": "food_delivery",
+            "target_audience": "students",
+            "delivery_model": "saas"
+          },
+          "complexity_assessment": {
+            "tier": "high",
+            "drivers": [
+              "peak traffic",
+              "payment split"
+            ],
+            "estimated_effort_band": "12-16 weeks"
+          },
+          "domain_analysis": {
+            "industry": "hospitality_tech",
+            "regulatory_notes": [],
+            "integration_landscape": [
+              "payments",
+              "meal plans"
+            ]
+          },
+          "consultation_plan": {
+            "objectives": [
+              "Define MVP",
+              "Identify key features",
+              "Establish partnerships with restaurants"
+            ],
+            "phases": [
+              "Phase 1: Discovery",
+              "Phase 2: Design",
+              "Phase 3: Development"
+            ],
+            "deliverables": [
+              "Business Requirements Document",
+              "Prototype",
+              "Technical Specifications"
+            ],
+            "constraints": [
+              "Must support peak lunch rush traffic",
+              "Mobile-first UX"
+            ]
+          },
+          "shared_context": {
+            "vocabulary": {},
+            "assumptions": [
+              "Students prefer mobile solutions",
+              "Group ordering will increase user engagement"
+            ],
+            "technical_constraints": [
+              "Real-time delivery tracking",
+              "Integration with campus dining systems"
+            ],
+            "nfr_hints": [
+              "99.9% uptime",
+              "Fast response times"
+            ],
+            "glossary": {}
+          },
+          "missing_information": [
+            "Details on local restaurant partnerships",
+            "Specific regulatory requirements for food delivery"
+          ],
+          "planning_metadata": {}
+        },
+        "validation_ok": true,
+        "validation_errors": [],
+        "top_level_keys": [
+          "project_classification",
+          "complexity_assessment",
+          "domain_analysis",
+          "consultation_plan",
+          "shared_context",
+          "missing_information",
+          "planning_metadata"
+        ]
+      },
+      "business_analyst": {
+        "execute_ok": true,
+        "execute_error": null,
+        "raw_llm_response": "{\n  \"brd_summary\": \"CampusBite Food Delivery is a platform designed to connect students with local restaurants and campus dining halls, focusing on group ordering, real-time delivery tracking, and meal plan integration.\",\n  \"functional_requirements\": [\n    \"The platform must allow users to place group orders.\",\n    \"Users must be able to track their deliveries in real-time.\",\n    \"The system must integrate with campus meal plans.\"\n  ],\n  \"non_functional_requirements\": [\n    \"The platform must support peak lunch rush traffic with 99.9% uptime.\",\n    \"The user experience must be mobile-first with fast response times.\"\n  ],\n  \"stakeholder_requirements\": [\n    \"Students need a seamless ordering experience.\",\n    \"Local restaurants need a reliable platform to reach students.\"\n  ],\n  \"user_stories\": [\n    {\n      \"id\": \"US-001\",\n      \"title\": \"Group Ordering\",\n      \"description\": \"As a student, I want to order food with my friends so that we can share the cost and enjoy meals together.\",\n      \"acceptance_criteria\": [\n        \"Users can create a group order with multiple items.\",\n        \"Users can invite friends to join the group order.\"\n      ],\n      \"priority\": \"high\"\n    },\n    {\n      \"id\": \"US-002\",\n      \"title\": \"Real-Time Delivery Tracking\",\n      \"description\": \"As a student, I want to track my food delivery in real-time so that I know when to expect my order.\",\n      \"acceptance_criteria\": [\n        \"Users receive updates on the status of their delivery.\",\n        \"Users can view the delivery driver's location on a map.\"\n      ],\n      \"priority\": \"medium\"\n    },\n    {\n      \"id\": \"US-003\",\n      \"title\": \"Meal Plan Integration\",\n      \"description\": \"As a student, I want to use my meal plan to pay for orders so that I can manage my budget effectively.\",\n      \"acceptance_criteria\": [\n        \"Users can link their meal plans to their accounts.\",\n        \"Users can pay for orders using their meal plan balance.\"\n      ],\n      \"priority\": \"medium\"\n    }\n  ],\n  \"acceptance_criteria_global\": [\n    \"The platform must be accessible on mobile devices.\",\n    \"The system must handle high traffic during peak hours without performance degradation.\"\n  ]\n}",
+        "token_usage": {
+          "provider": "openai",
+          "model_name": "gpt-4o-mini",
+          "prompt_tokens": 1346,
+          "completion_tokens": 488,
+          "total_tokens": 1834
+        },
+        "parse_ok": true,
+        "parse_error": null,
+        "parsed_json": {
+          "brd_summary": "CampusBite Food Delivery is a platform designed to connect students with local restaurants and campus dining halls, focusing on group ordering, real-time delivery tracking, and meal plan integration.",
+          "functional_requirements": [
+            "The platform must allow users to place group orders.",
+            "Users must be able to track their deliveries in real-time.",
+            "The system must integrate with campus meal plans."
+          ],
+          "non_functional_requirements": [
+            "The platform must support peak lunch rush traffic with 99.9% uptime.",
+            "The user experience must be mobile-first with fast response times."
+          ],
+          "stakeholder_requirements": [
+            "Students need a seamless ordering experience.",
+            "Local restaurants need a reliable platform to reach students."
+          ],
+          "user_stories": [
+            {
+              "id": "US-001",
+              "title": "Group Ordering",
+              "description": "As a student, I want to order food with my friends so that we can share the cost and enjoy meals together.",
+              "acceptance_criteria": [
+                "Users can create a group order with multiple items.",
+                "Users can invite friends to join the group order."
+              ],
+              "priority": "high"
+            },
+            {
+              "id": "US-002",
+              "title": "Real-Time Delivery Tracking",
+              "description": "As a student, I want to track my food delivery in real-time so that I know when to expect my order.",
+              "acceptance_criteria": [
+                "Users receive updates on the status of their delivery.",
+                "Users can view the delivery driver's location on a map."
+              ],
+              "priority": "medium"
+            },
+            {
+              "id": "US-003",
+              "title": "Meal Plan Integration",
+              "description": "As a student, I want to use my meal plan to pay for orders so that I can manage my budget effectively.",
+              "acceptance_criteria": [
+                "Users can link their meal plans to their accounts.",
+                "Users can pay for orders using their meal plan balance."
+              ],
+              "priority": "medium"
+            }
+          ],
+          "acceptance_criteria_global": [
+            "The platform must be accessible on mobile devices.",
+            "The system must handle high traffic during peak hours without performance degradation."
+          ]
+        },
+        "validation_ok": true,
+        "validation_errors": [],
+        "top_level_keys": [
+          "brd_summary",
+          "functional_requirements",
+          "non_functional_requirements",
+          "stakeholder_requirements",
+          "user_stories",
+          "acceptance_criteria_global"
+        ]
+      },
+      "system_architect": {
+        "execute_ok": true,
+        "execute_error": null,
+        "raw_llm_response": "{\n  \"architecture_overview\": \"CampusBite Food Delivery is a mobile-first platform designed to connect students with local restaurants and campus dining halls, focusing on group ordering, real-time delivery tracking, and meal plan integration. The system is built to handle peak traffic during lunch hours while ensuring a seamless user experience.\",\n  \"tech_stack\": {\n    \"frontend\": \"React Native\",\n    \"backend\": \"Node.js\",\n    \"database\": \"MongoDB\"\n  },\n  \"scalability_plan\": \"Utilize load balancers and microservices architecture to horizontally scale during peak traffic, ensuring 99.9% uptime.\",\n  \"security_considerations\": [\n    \"Data encryption in transit and at rest\",\n    \"Secure payment processing with PCI compliance\"\n  ],\n  \"database_schema_description\": \"The database includes collections for users, orders, restaurants, and meal plans, allowing for efficient querying and data management.\",\n  \"services\": [\n    {\n      \"name\": \"order_service\",\n      \"responsibility\": \"Manage group orders and payment processing\",\n      \"interfaces\": [\"REST API\"]\n    },\n    {\n      \"name\": \"tracking_service\",\n      \"responsibility\": \"Provide real-time delivery tracking\",\n      \"interfaces\": [\"WebSocket\"]\n    },\n    {\n      \"name\": \"meal_plan_service\",\n      \"responsibility\": \"Integrate with campus meal plans for payment\",\n      \"interfaces\": [\"REST API\"]\n    }\n  ],\n  \"infrastructure_recommendations\": [\n    \"Kubernetes for container orchestration\",\n    \"AWS for cloud hosting and scalability\",\n    \"Redis for caching to improve response times\"\n  ]\n}",
+        "token_usage": {
+          "provider": "openai",
+          "model_name": "gpt-4o-mini",
+          "prompt_tokens": 1756,
+          "completion_tokens": 334,
+          "total_tokens": 2090
+        },
+        "parse_ok": true,
+        "parse_error": null,
+        "parsed_json": {
+          "architecture_overview": "CampusBite Food Delivery is a mobile-first platform designed to connect students with local restaurants and campus dining halls, focusing on group ordering, real-time delivery tracking, and meal plan integration. The system is built to handle peak traffic during lunch hours while ensuring a seamless user experience.",
+          "tech_stack": {
+            "frontend": "React Native",
+            "backend": "Node.js",
+            "database": "MongoDB"
+          },
+          "scalability_plan": "Utilize load balancers and microservices architecture to horizontally scale during peak traffic, ensuring 99.9% uptime.",
+          "security_considerations": [
+            "Data encryption in transit and at rest",
+            "Secure payment processing with PCI compliance"
+          ],
+          "database_schema_description": "The database includes collections for users, orders, restaurants, and meal plans, allowing for efficient querying and data management.",
+          "services": [
+            {
+              "name": "order_service",
+              "responsibility": "Manage group orders and payment processing",
+              "interfaces": [
+                "REST API"
+              ]
+            },
+            {
+              "name": "tracking_service",
+              "responsibility": "Provide real-time delivery tracking",
+              "interfaces": [
+                "WebSocket"
+              ]
+            },
+            {
+              "name": "meal_plan_service",
+              "responsibility": "Integrate with campus meal plans for payment",
+              "interfaces": [
+                "REST API"
+              ]
+            }
+          ],
+          "infrastructure_recommendations": [
+            "Kubernetes for container orchestration",
+            "AWS for cloud hosting and scalability",
+            "Redis for caching to improve response times"
+          ]
+        },
+        "validation_ok": true,
+        "validation_errors": [],
+        "top_level_keys": [
+          "architecture_overview",
+          "tech_stack",
+          "scalability_plan",
+          "security_considerations",
+          "database_schema_description",
+          "services",
+          "infrastructure_recommendations"
+        ]
+      }
+    },
+    {
+      "scenario_id": "hospital_mgmt",
+      "title": "CareFlow Hospital Management",
+      "model": "gpt-4o-mini",
+      "planner": {
+        "execute_ok": true,
+        "execute_error": null,
+        "raw_llm_response": "{\n  \"project_classification\": {\n    \"project_type\": \"b2b_saas\",\n    \"domain\": \"healthcare\",\n    \"target_audience\": \"mid-size clinics\",\n    \"delivery_model\": \"saas\"\n  },\n  \"complexity_assessment\": {\n    \"tier\": \"high\",\n    \"drivers\": [\"HIPAA compliance\", \"role-based access\"],\n    \"estimated_effort_band\": \"16-20 weeks\"\n  },\n  \"domain_analysis\": {\n    \"industry\": \"healthcare_tech\",\n    \"regulatory_notes\": [\"HIPAA compliance is mandatory\"],\n    \"integration_landscape\": [\"EHR systems\", \"billing systems\"]\n  },\n  \"consultation_plan\": {\n    \"objectives\": [\"Define system requirements\", \"Establish security protocols\"],\n    \"phases\": [\"Phase 1: Discovery\", \"Phase 2: Design\"],\n    \"deliverables\": [\"Requirements Specification Document\", \"System Architecture Diagram\"],\n    \"constraints\": [\"Must comply with HIPAA regulations\"]\n  },\n  \"shared_context\": {\n    \"vocabulary\": {},\n    \"assumptions\": [\"User-friendly interface for staff\", \"Scalable architecture\"],\n    \"technical_constraints\": [\"Must support role-based access control\", \"Data encryption required\"],\n    \"nfr_hints\": [\"99.9% uptime\", \"Fast response times\"],\n    \"glossary\": {}\n  },\n  \"missing_information\": [\"Specific integration requirements with existing systems\", \"Detailed user roles and permissions\"],\n  \"planning_metadata\": {}\n}",
+        "token_usage": {
+          "provider": "openai",
+          "model_name": "gpt-4o-mini",
+          "prompt_tokens": 1405,
+          "completion_tokens": 314,
+          "total_tokens": 1719
+        },
+        "parse_ok": true,
+        "parse_error": null,
+        "parsed_json": {
+          "project_classification": {
+            "project_type": "b2b_saas",
+            "domain": "healthcare",
+            "target_audience": "mid-size clinics",
+            "delivery_model": "saas"
+          },
+          "complexity_assessment": {
+            "tier": "high",
+            "drivers": [
+              "HIPAA compliance",
+              "role-based access"
+            ],
+            "estimated_effort_band": "16-20 weeks"
+          },
+          "domain_analysis": {
+            "industry": "healthcare_tech",
+            "regulatory_notes": [
+              "HIPAA compliance is mandatory"
+            ],
+            "integration_landscape": [
+              "EHR systems",
+              "billing systems"
+            ]
+          },
+          "consultation_plan": {
+            "objectives": [
+              "Define system requirements",
+              "Establish security protocols"
+            ],
+            "phases": [
+              "Phase 1: Discovery",
+              "Phase 2: Design"
+            ],
+            "deliverables": [
+              "Requirements Specification Document",
+              "System Architecture Diagram"
+            ],
+            "constraints": [
+              "Must comply with HIPAA regulations"
+            ]
+          },
+          "shared_context": {
+            "vocabulary": {},
+            "assumptions": [
+              "User-friendly interface for staff",
+              "Scalable architecture"
+            ],
+            "technical_constraints": [
+              "Must support role-based access control",
+              "Data encryption required"
+            ],
+            "nfr_hints": [
+              "99.9% uptime",
+              "Fast response times"
+            ],
+            "glossary": {}
+          },
+          "missing_information": [
+            "Specific integration requirements with existing systems",
+            "Detailed user roles and permissions"
+          ],
+          "planning_metadata": {}
+        },
+        "validation_ok": true,
+        "validation_errors": [],
+        "top_level_keys": [
+          "project_classification",
+          "complexity_assessment",
+          "domain_analysis",
+          "consultation_plan",
+          "shared_context",
+          "missing_information",
+          "planning_metadata"
+        ]
+      },
+      "business_analyst": {
+        "execute_ok": true,
+        "execute_error": null,
+        "raw_llm_response": "{\n  \"brd_summary\": \"CareFlow Hospital Management is a comprehensive hospital management system designed for mid-size clinics, focusing on patient registration, appointment scheduling, electronic health records, lab orders, billing, and role-based access for medical staff, ensuring HIPAA compliance.\",\n  \"functional_requirements\": [\n    \"The system must allow for patient registration and management.\",\n    \"The system must enable appointment scheduling for patients and doctors.\",\n    \"The system must provide electronic health records management.\",\n    \"The system must facilitate lab orders and results tracking.\",\n    \"The system must include billing functionalities for patient services.\",\n    \"The system must support role-based access for doctors, nurses, and admin staff.\"\n  ],\n  \"non_functional_requirements\": [\n    \"The system must comply with HIPAA regulations for data security.\",\n    \"The system must ensure 99.9% uptime and fast response times.\"\n  ],\n  \"stakeholder_requirements\": [\n    \"Doctors need access to patient records and appointment schedules.\",\n    \"Nurses require the ability to update patient information and lab orders.\",\n    \"Admin staff must manage patient registrations and billing processes.\"\n  ],\n  \"user_stories\": [\n    {\n      \"id\": \"US-001\",\n      \"title\": \"Patient Registration\",\n      \"description\": \"As an admin staff, I want to register new patients in the system so that they can book appointments and receive care.\",\n      \"acceptance_criteria\": [\n        \"Given I am on the registration page, when I enter patient details and submit, then the patient should be registered successfully.\"\n      ],\n      \"priority\": \"high\"\n    },\n    {\n      \"id\": \"US-002\",\n      \"title\": \"Appointment Scheduling\",\n      \"description\": \"As a doctor, I want to schedule appointments with patients so that I can manage my time effectively.\",\n      \"acceptance_criteria\": [\n        \"Given I am logged in as a doctor, when I select a patient and choose a time slot, then the appointment should be scheduled.\"\n      ],\n      \"priority\": \"high\"\n    },\n    {\n      \"id\": \"US-003\",\n      \"title\": \"Electronic Health Records Management\",\n      \"description\": \"As a nurse, I want to access and update electronic health records so that patient information is always current.\",\n      \"acceptance_criteria\": [\n        \"Given I am viewing a patient's record, when I update their health information and save, then the changes should be reflected in the system.\"\n      ],\n      \"priority\": \"medium\"\n    }\n  ],\n  \"acceptance_criteria_global\": [\n    \"All user data must be encrypted in transit and at rest.\",\n    \"The system must log all access and modifications to patient records for audit purposes.\"\n  ]\n}",
+        "token_usage": {
+          "provider": "openai",
+          "model_name": "gpt-4o-mini",
+          "prompt_tokens": 1331,
+          "completion_tokens": 564,
+          "total_tokens": 1895
+        },
+        "parse_ok": true,
+        "parse_error": null,
+        "parsed_json": {
+          "brd_summary": "CareFlow Hospital Management is a comprehensive hospital management system designed for mid-size clinics, focusing on patient registration, appointment scheduling, electronic health records, lab orders, billing, and role-based access for medical staff, ensuring HIPAA compliance.",
+          "functional_requirements": [
+            "The system must allow for patient registration and management.",
+            "The system must enable appointment scheduling for patients and doctors.",
+            "The system must provide electronic health records management.",
+            "The system must facilitate lab orders and results tracking.",
+            "The system must include billing functionalities for patient services.",
+            "The system must support role-based access for doctors, nurses, and admin staff."
+          ],
+          "non_functional_requirements": [
+            "The system must comply with HIPAA regulations for data security.",
+            "The system must ensure 99.9% uptime and fast response times."
+          ],
+          "stakeholder_requirements": [
+            "Doctors need access to patient records and appointment schedules.",
+            "Nurses require the ability to update patient information and lab orders.",
+            "Admin staff must manage patient registrations and billing processes."
+          ],
+          "user_stories": [
+            {
+              "id": "US-001",
+              "title": "Patient Registration",
+              "description": "As an admin staff, I want to register new patients in the system so that they can book appointments and receive care.",
+              "acceptance_criteria": [
+                "Given I am on the registration page, when I enter patient details and submit, then the patient should be registered successfully."
+              ],
+              "priority": "high"
+            },
+            {
+              "id": "US-002",
+              "title": "Appointment Scheduling",
+              "description": "As a doctor, I want to schedule appointments with patients so that I can manage my time effectively.",
+              "acceptance_criteria": [
+                "Given I am logged in as a doctor, when I select a patient and choose a time slot, then the appointment should be scheduled."
+              ],
+              "priority": "high"
+            },
+            {
+              "id": "US-003",
+              "title": "Electronic Health Records Management",
+              "description": "As a nurse, I want to access and update electronic health records so that patient information is always current.",
+              "acceptance_criteria": [
+                "Given I am viewing a patient's record, when I update their health information and save, then the changes should be reflected in the system."
+              ],
+              "priority": "medium"
+            }
+          ],
+          "acceptance_criteria_global": [
+            "All user data must be encrypted in transit and at rest.",
+            "The system must log all access and modifications to patient records for audit purposes."
+          ]
+        },
+        "validation_ok": true,
+        "validation_errors": [],
+        "top_level_keys": [
+          "brd_summary",
+          "functional_requirements",
+          "non_functional_requirements",
+          "stakeholder_requirements",
+          "user_stories",
+          "acceptance_criteria_global"
+        ]
+      },
+      "system_architect": {
+        "execute_ok": true,
+        "execute_error": null,
+        "raw_llm_response": "{\n  \"architecture_overview\": \"CareFlow Hospital Management is a SaaS solution designed for mid-size clinics, focusing on patient registration, appointment scheduling, electronic health records, lab orders, billing, and role-based access, ensuring compliance with HIPAA regulations.\",\n  \"tech_stack\": {\n    \"frontend\": \"React\",\n    \"backend\": \"Node.js\",\n    \"database\": \"PostgreSQL\"\n  },\n  \"scalability_plan\": \"The system will implement horizontal scaling to handle increased user load and data volume, utilizing cloud services for dynamic resource allocation.\",\n  \"security_considerations\": [\n    \"Data encryption in transit and at rest\",\n    \"Role-based access control\"\n  ],\n  \"database_schema_description\": \"The database will include tables for users, patients, appointments, health records, lab orders, and billing information, ensuring normalization and compliance with HIPAA.\",\n  \"services\": [\n    {\n      \"name\": \"user_management\",\n      \"responsibility\": \"Manage user roles and authentication\",\n      \"interfaces\": [\"REST API\"]\n    },\n    {\n      \"name\": \"patient_management\",\n      \"responsibility\": \"Handle patient registration and information updates\",\n      \"interfaces\": [\"REST API\"]\n    },\n    {\n      \"name\": \"appointment_scheduling\",\n      \"responsibility\": \"Manage appointment bookings and notifications\",\n      \"interfaces\": [\"REST API\"]\n    },\n    {\n      \"name\": \"health_records\",\n      \"responsibility\": \"Manage electronic health records and updates\",\n      \"interfaces\": [\"REST API\"]\n    },\n    {\n      \"name\": \"billing\",\n      \"responsibility\": \"Handle billing processes and payment tracking\",\n      \"interfaces\": [\"REST API\"]\n    }\n  ],\n  \"infrastructure_recommendations\": [\n    \"Use Docker for containerization\",\n    \"Implement CI/CD pipelines for continuous integration and deployment\",\n    \"Utilize cloud services for hosting and scalability\"\n  ]\n}",
+        "token_usage": {
+          "provider": "openai",
+          "model_name": "gpt-4o-mini",
+          "prompt_tokens": 1817,
+          "completion_tokens": 392,
+          "total_tokens": 2209
+        },
+        "parse_ok": true,
+        "parse_error": null,
+        "parsed_json": {
+          "architecture_overview": "CareFlow Hospital Management is a SaaS solution designed for mid-size clinics, focusing on patient registration, appointment scheduling, electronic health records, lab orders, billing, and role-based access, ensuring compliance with HIPAA regulations.",
+          "tech_stack": {
+            "frontend": "React",
+            "backend": "Node.js",
+            "database": "PostgreSQL"
+          },
+          "scalability_plan": "The system will implement horizontal scaling to handle increased user load and data volume, utilizing cloud services for dynamic resource allocation.",
+          "security_considerations": [
+            "Data encryption in transit and at rest",
+            "Role-based access control"
+          ],
+          "database_schema_description": "The database will include tables for users, patients, appointments, health records, lab orders, and billing information, ensuring normalization and compliance with HIPAA.",
+          "services": [
+            {
+              "name": "user_management",
+              "responsibility": "Manage user roles and authentication",
+              "interfaces": [
+                "REST API"
+              ]
+            },
+            {
+              "name": "patient_management",
+              "responsibility": "Handle patient registration and information updates",
+              "interfaces": [
+                "REST API"
+              ]
+            },
+            {
+              "name": "appointment_scheduling",
+              "responsibility": "Manage appointment bookings and notifications",
+              "interfaces": [
+                "REST API"
+              ]
+            },
+            {
+              "name": "health_records",
+              "responsibility": "Manage electronic health records and updates",
+              "interfaces": [
+                "REST API"
+              ]
+            },
+            {
+              "name": "billing",
+              "responsibility": "Handle billing processes and payment tracking",
+              "interfaces": [
+                "REST API"
+              ]
+            }
+          ],
+          "infrastructure_recommendations": [
+            "Use Docker for containerization",
+            "Implement CI/CD pipelines for continuous integration and deployment",
+            "Utilize cloud services for hosting and scalability"
+          ]
+        },
+        "validation_ok": true,
+        "validation_errors": [],
+        "top_level_keys": [
+          "architecture_overview",
+          "tech_stack",
+          "scalability_plan",
+          "security_considerations",
+          "database_schema_description",
+          "services",
+          "infrastructure_recommendations"
+        ]
+      }
+    },
+    {
+      "scenario_id": "crm_saas",
+      "title": "PipelineHQ CRM",
+      "model": "gpt-4o-mini",
+      "planner": {
+        "execute_ok": true,
+        "execute_error": null,
+        "raw_llm_response": "{\n  \"project_classification\": {\n    \"project_type\": \"b2b_saas\",\n    \"domain\": \"crm\",\n    \"target_audience\": \"SMB sales teams\",\n    \"delivery_model\": \"saas\"\n  },\n  \"complexity_assessment\": {\n    \"tier\": \"medium\",\n    \"drivers\": [\"multi-tenant architecture\", \"GDPR compliance\"],\n    \"estimated_effort_band\": \"8-12 weeks\"\n  },\n  \"domain_analysis\": {\n    \"industry\": \"software\",\n    \"regulatory_notes\": [\"GDPR compliance required\"],\n    \"integration_landscape\": [\"HubSpot\"]\n  },\n  \"consultation_plan\": {\n    \"objectives\": [\"Define MVP features\", \"Establish compliance requirements\"],\n    \"phases\": [\"Phase 1: Discovery\", \"Phase 2: Design\"],\n    \"deliverables\": [\"Requirements Document\", \"Compliance Checklist\"],\n    \"constraints\": [\"GDPR compliance\", \"Multi-tenant architecture\"]\n  },\n  \"shared_context\": {\n    \"vocabulary\": {},\n    \"assumptions\": [\"Users will require calendar integration\", \"Email sequences are essential for sales\"],\n    \"technical_constraints\": [\"Must support multi-tenant architecture\", \"Integration with HubSpot\"],\n    \"nfr_hints\": [\"Data security and privacy\", \"Scalability for SMBs\"],\n    \"glossary\": {}\n  },\n  \"missing_information\": [\"Specific features for lead capture\", \"Details on deal forecasting requirements\"],\n  \"planning_metadata\": {}\n}",
+        "token_usage": {
+          "provider": "openai",
+          "model_name": "gpt-4o-mini",
+          "prompt_tokens": 1401,
+          "completion_tokens": 312,
+          "total_tokens": 1713
+        },
+        "parse_ok": true,
+        "parse_error": null,
+        "parsed_json": {
+          "project_classification": {
+            "project_type": "b2b_saas",
+            "domain": "crm",
+            "target_audience": "SMB sales teams",
+            "delivery_model": "saas"
+          },
+          "complexity_assessment": {
+            "tier": "medium",
+            "drivers": [
+              "multi-tenant architecture",
+              "GDPR compliance"
+            ],
+            "estimated_effort_band": "8-12 weeks"
+          },
+          "domain_analysis": {
+            "industry": "software",
+            "regulatory_notes": [
+              "GDPR compliance required"
+            ],
+            "integration_landscape": [
+              "HubSpot"
+            ]
+          },
+          "consultation_plan": {
+            "objectives": [
+              "Define MVP features",
+              "Establish compliance requirements"
+            ],
+            "phases": [
+              "Phase 1: Discovery",
+              "Phase 2: Design"
+            ],
+            "deliverables": [
+              "Requirements Document",
+              "Compliance Checklist"
+            ],
+            "constraints": [
+              "GDPR compliance",
+              "Multi-tenant architecture"
+            ]
+          },
+          "shared_context": {
+            "vocabulary": {},
+            "assumptions": [
+              "Users will require calendar integration",
+              "Email sequences are essential for sales"
+            ],
+            "technical_constraints": [
+              "Must support multi-tenant architecture",
+              "Integration with HubSpot"
+            ],
+            "nfr_hints": [
+              "Data security and privacy",
+              "Scalability for SMBs"
+            ],
+            "glossary": {}
+          },
+          "missing_information": [
+            "Specific features for lead capture",
+            "Details on deal forecasting requirements"
+          ],
+          "planning_metadata": {}
+        },
+        "validation_ok": true,
+        "validation_errors": [],
+        "top_level_keys": [
+          "project_classification",
+          "complexity_assessment",
+          "domain_analysis",
+          "consultation_plan",
+          "shared_context",
+          "missing_information",
+          "planning_metadata"
+        ]
+      },
+      "business_analyst": {
+        "execute_ok": true,
+        "execute_error": null,
+        "raw_llm_response": "{\n  \"brd_summary\": \"PipelineHQ CRM is a B2B SaaS solution designed for SMB sales teams, offering features such as lead capture, pipeline stages, email sequences, calendar integration, deal forecasting, team dashboards, and HubSpot import, while ensuring multi-tenant workspace isolation and GDPR compliance.\",\n  \"functional_requirements\": [\n    \"Lead capture functionality to gather and manage potential customer information.\",\n    \"Pipeline stages to track the progress of deals through various stages.\",\n    \"Email sequences to automate communication with leads and customers.\",\n    \"Calendar integration for scheduling and managing appointments.\",\n    \"Deal forecasting tools to predict sales outcomes based on current pipeline data.\",\n    \"Team dashboards for performance tracking and reporting.\",\n    \"Import functionality for migrating data from HubSpot.\"\n  ],\n  \"non_functional_requirements\": [\n    \"Ensure GDPR compliance to protect user data and privacy.\",\n    \"Implement multi-tenant architecture to support multiple clients securely.\"\n  ],\n  \"stakeholder_requirements\": [\n    \"Sales teams need an efficient way to manage leads and track sales activities.\",\n    \"Management requires insights into team performance and sales forecasts.\"\n  ],\n  \"user_stories\": [\n    {\n      \"id\": \"US-001\",\n      \"title\": \"Capture leads\",\n      \"description\": \"As a sales representative, I want to capture leads through a web form so that I can manage potential customers effectively.\",\n      \"acceptance_criteria\": [\n        \"Given I am on the lead capture page, when I fill out the form and submit, then the lead should be saved in the CRM.\"\n      ],\n      \"priority\": \"high\"\n    },\n    {\n      \"id\": \"US-002\",\n      \"title\": \"Track pipeline stages\",\n      \"description\": \"As a sales manager, I want to visualize the pipeline stages so that I can monitor the progress of deals.\",\n      \"acceptance_criteria\": [\n        \"Given I am on the pipeline dashboard, when I view the stages, then I should see all active deals categorized by their current stage.\"\n      ],\n      \"priority\": \"medium\"\n    },\n    {\n      \"id\": \"US-003\",\n      \"title\": \"Automate email sequences\",\n      \"description\": \"As a sales representative, I want to set up email sequences so that I can automate follow-ups with leads.\",\n      \"acceptance_criteria\": [\n        \"Given I have created an email sequence, when I assign it to a lead, then the emails should be sent automatically based on the defined schedule.\"\n      ],\n      \"priority\": \"high\"\n    }\n  ],\n  \"acceptance_criteria_global\": [\n    \"All features must comply with GDPR regulations.\",\n    \"The system must support multi-tenant architecture to ensure data isolation.\"\n  ]\n}",
+        "token_usage": {
+          "provider": "openai",
+          "model_name": "gpt-4o-mini",
+          "prompt_tokens": 1325,
+          "completion_tokens": 566,
+          "total_tokens": 1891
+        },
+        "parse_ok": true,
+        "parse_error": null,
+        "parsed_json": {
+          "brd_summary": "PipelineHQ CRM is a B2B SaaS solution designed for SMB sales teams, offering features such as lead capture, pipeline stages, email sequences, calendar integration, deal forecasting, team dashboards, and HubSpot import, while ensuring multi-tenant workspace isolation and GDPR compliance.",
+          "functional_requirements": [
+            "Lead capture functionality to gather and manage potential customer information.",
+            "Pipeline stages to track the progress of deals through various stages.",
+            "Email sequences to automate communication with leads and customers.",
+            "Calendar integration for scheduling and managing appointments.",
+            "Deal forecasting tools to predict sales outcomes based on current pipeline data.",
+            "Team dashboards for performance tracking and reporting.",
+            "Import functionality for migrating data from HubSpot."
+          ],
+          "non_functional_requirements": [
+            "Ensure GDPR compliance to protect user data and privacy.",
+            "Implement multi-tenant architecture to support multiple clients securely."
+          ],
+          "stakeholder_requirements": [
+            "Sales teams need an efficient way to manage leads and track sales activities.",
+            "Management requires insights into team performance and sales forecasts."
+          ],
+          "user_stories": [
+            {
+              "id": "US-001",
+              "title": "Capture leads",
+              "description": "As a sales representative, I want to capture leads through a web form so that I can manage potential customers effectively.",
+              "acceptance_criteria": [
+                "Given I am on the lead capture page, when I fill out the form and submit, then the lead should be saved in the CRM."
+              ],
+              "priority": "high"
+            },
+            {
+              "id": "US-002",
+              "title": "Track pipeline stages",
+              "description": "As a sales manager, I want to visualize the pipeline stages so that I can monitor the progress of deals.",
+              "acceptance_criteria": [
+                "Given I am on the pipeline dashboard, when I view the stages, then I should see all active deals categorized by their current stage."
+              ],
+              "priority": "medium"
+            },
+            {
+              "id": "US-003",
+              "title": "Automate email sequences",
+              "description": "As a sales representative, I want to set up email sequences so that I can automate follow-ups with leads.",
+              "acceptance_criteria": [
+                "Given I have created an email sequence, when I assign it to a lead, then the emails should be sent automatically based on the defined schedule."
+              ],
+              "priority": "high"
+            }
+          ],
+          "acceptance_criteria_global": [
+            "All features must comply with GDPR regulations.",
+            "The system must support multi-tenant architecture to ensure data isolation."
+          ]
+        },
+        "validation_ok": true,
+        "validation_errors": [],
+        "top_level_keys": [
+          "brd_summary",
+          "functional_requirements",
+          "non_functional_requirements",
+          "stakeholder_requirements",
+          "user_stories",
+          "acceptance_criteria_global"
+        ]
+      },
+      "system_architect": {
+        "execute_ok": true,
+        "execute_error": null,
+        "raw_llm_response": "{\n  \"architecture_overview\": \"PipelineHQ CRM is a B2B SaaS solution tailored for SMB sales teams, featuring lead capture, pipeline management, email automation, calendar integration, deal forecasting, team dashboards, and HubSpot data import, all while ensuring multi-tenant workspace isolation and compliance with GDPR.\",\n  \"tech_stack\": {\n    \"frontend\": \"React\",\n    \"backend\": \"Node.js\",\n    \"database\": \"PostgreSQL\"\n  },\n  \"scalability_plan\": \"Implement horizontal scaling to accommodate increasing user load and data volume, ensuring performance remains optimal for SMBs.\",\n  \"security_considerations\": [\n    \"Data encryption at rest and in transit\",\n    \"Regular security audits and compliance checks\"\n  ],\n  \"database_schema_description\": \"The database will include tables for users, leads, deals, email sequences, and activity logs, ensuring multi-tenant data isolation.\",\n  \"services\": [\n    {\n      \"name\": \"lead_service\",\n      \"responsibility\": \"Manage lead capture and tracking\",\n      \"interfaces\": [\"REST API\"]\n    },\n    {\n      \"name\": \"pipeline_service\",\n      \"responsibility\": \"Handle pipeline stages and deal tracking\",\n      \"interfaces\": [\"REST API\"]\n    },\n    {\n      \"name\": \"email_service\",\n      \"responsibility\": \"Automate email sequences and communications\",\n      \"interfaces\": [\"REST API\"]\n    },\n    {\n      \"name\": \"calendar_service\",\n      \"responsibility\": \"Integrate calendar functionalities for scheduling\",\n      \"interfaces\": [\"REST API\"]\n    },\n    {\n      \"name\": \"forecasting_service\",\n      \"responsibility\": \"Provide deal forecasting and analytics\",\n      \"interfaces\": [\"REST API\"]\n    },\n    {\n      \"name\": \"dashboard_service\",\n      \"responsibility\": \"Generate team performance dashboards\",\n      \"interfaces\": [\"REST API\"]\n    },\n    {\n      \"name\": \"hubspot_import_service\",\n      \"responsibility\": \"Facilitate data import from HubSpot\",\n      \"interfaces\": [\"REST API\"]\n    }\n  ],\n  \"infrastructure_recommendations\": [\n    \"Kubernetes for container orchestration\",\n    \"AWS for cloud hosting and scalability\",\n    \"Docker for containerization\"\n  ]\n}",
+        "token_usage": {
+          "provider": "openai",
+          "model_name": "gpt-4o-mini",
+          "prompt_tokens": 1813,
+          "completion_tokens": 461,
+          "total_tokens": 2274
+        },
+        "parse_ok": true,
+        "parse_error": null,
+        "parsed_json": {
+          "architecture_overview": "PipelineHQ CRM is a B2B SaaS solution tailored for SMB sales teams, featuring lead capture, pipeline management, email automation, calendar integration, deal forecasting, team dashboards, and HubSpot data import, all while ensuring multi-tenant workspace isolation and compliance with GDPR.",
+          "tech_stack": {
+            "frontend": "React",
+            "backend": "Node.js",
+            "database": "PostgreSQL"
+          },
+          "scalability_plan": "Implement horizontal scaling to accommodate increasing user load and data volume, ensuring performance remains optimal for SMBs.",
+          "security_considerations": [
+            "Data encryption at rest and in transit",
+            "Regular security audits and compliance checks"
+          ],
+          "database_schema_description": "The database will include tables for users, leads, deals, email sequences, and activity logs, ensuring multi-tenant data isolation.",
+          "services": [
+            {
+              "name": "lead_service",
+              "responsibility": "Manage lead capture and tracking",
+              "interfaces": [
+                "REST API"
+              ]
+            },
+            {
+              "name": "pipeline_service",
+              "responsibility": "Handle pipeline stages and deal tracking",
+              "interfaces": [
+                "REST API"
+              ]
+            },
+            {
+              "name": "email_service",
+              "responsibility": "Automate email sequences and communications",
+              "interfaces": [
+                "REST API"
+              ]
+            },
+            {
+              "name": "calendar_service",
+              "responsibility": "Integrate calendar functionalities for scheduling",
+              "interfaces": [
+                "REST API"
+              ]
+            },
+            {
+              "name": "forecasting_service",
+              "responsibility": "Provide deal forecasting and analytics",
+              "interfaces": [
+                "REST API"
+              ]
+            },
+            {
+              "name": "dashboard_service",
+              "responsibility": "Generate team performance dashboards",
+              "interfaces": [
+                "REST API"
+              ]
+            },
+            {
+              "name": "hubspot_import_service",
+              "responsibility": "Facilitate data import from HubSpot",
+              "interfaces": [
+                "REST API"
+              ]
+            }
+          ],
+          "infrastructure_recommendations": [
+            "Kubernetes for container orchestration",
+            "AWS for cloud hosting and scalability",
+            "Docker for containerization"
+          ]
+        },
+        "validation_ok": true,
+        "validation_errors": [],
+        "top_level_keys": [
+          "architecture_overview",
+          "tech_stack",
+          "scalability_plan",
+          "security_considerations",
+          "database_schema_description",
+          "services",
+          "infrastructure_recommendations"
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,774 @@
+{
+  "generated_at": "2026-06-01T16:32:34.537061+00:00",
+  "preflight": {
+    "api_key_detected": true,
+    "provider": "openai",
+    "model": "gpt-4o-mini",
+    "execution_mode": "llm",
+    "usage_tracking": true,
+    "checkpointing": true,
+    "prompt_versions": {
+      "planner": "planner_v1",
+      "business_analyst": "business_analyst_v1",
+      "system_architect": "architect_v1"
+    }
+  },
+  "pilot_passed": true,
+  "scenarios_run": 3,
+  "prompt_versions": {
+    "planner": "planner_v1",
+    "business_analyst": "business_analyst_v1",
+    "system_architect": "architect_v1"
+  },
+  "summary": {
+    "avg_planner_score": 4.53,
+    "avg_ba_score": 4.39,
+    "avg_architect_score": 4.39,
+    "artifact_validation_pct": 100.0,
+    "total_cost_usd": "0.005806",
+    "total_tokens": 22178,
+    "total_runtime_ms": 353952,
+    "critical_hallucination_count": 0,
+    "cost_tracking_ok": true,
+    "checkpoint_recovery_ok": true,
+    "openai_validated": true
+  },
+  "best_outputs": [
+    {
+      "scenario_id": "food_delivery",
+      "title": "CampusBite Food Delivery",
+      "run_id": "a6c672fb-b5bc-4c5d-a9b3-3a991c7f63a5",
+      "status": "completed",
+      "validation_status": "passed",
+      "runtime_ms": 284010,
+      "total_tokens": 7441,
+      "total_cost_usd": "0.001941",
+      "schema_validation_ok": true,
+      "artifacts_ok": true,
+      "artifacts": [
+        "consultation_plan",
+        "shared_context",
+        "brd",
+        "user_stories",
+        "architecture_doc",
+        "database_schema",
+        "infrastructure_plan",
+        "consultation_package"
+      ],
+      "agent_usage": {
+        "planner": {
+          "prompt_version": "planner_v1",
+          "template_id": "planner_v1",
+          "model": "gpt-4o-mini",
+          "provider": "openai",
+          "prompt_tokens": 1386,
+          "completion_tokens": 332,
+          "total_tokens": 1718,
+          "estimated_cost_usd": "0.000407",
+          "execution_time_ms": 8876
+        },
+        "business_analyst": {
+          "prompt_version": "business_analyst_v1",
+          "template_id": "business_analyst_v1",
+          "model": "gpt-4o-mini",
+          "provider": "openai",
+          "prompt_tokens": 1831,
+          "completion_tokens": 1113,
+          "total_tokens": 2944,
+          "estimated_cost_usd": "0.000942",
+          "execution_time_ms": 13495
+        },
+        "system_architect": {
+          "prompt_version": "architect_v1",
+          "template_id": "architect_v1",
+          "model": "gpt-4o-mini",
+          "provider": "openai",
+          "prompt_tokens": 2390,
+          "completion_tokens": 389,
+          "total_tokens": 2779,
+          "estimated_cost_usd": "0.000592",
+          "execution_time_ms": 261506
+        }
+      },
+      "planner_categories": {
+        "domain_understanding": 5.0,
+        "complexity_analysis": 4.5,
+        "context_quality": 4.3,
+        "requirement_discovery": 4.3
+      },
+      "ba_categories": {
+        "functional_requirements": 4.5,
+        "non_functional_requirements": 4.65,
+        "user_stories": 4.5,
+        "acceptance_criteria": 4.05
+      },
+      "architect_categories": {
+        "technology_selection": 4.75,
+        "architecture_quality": 5.0,
+        "database_design": 4.2,
+        "scalability_planning": 4.2,
+        "security_considerations": 3.9
+      },
+      "planner_score": 4.53,
+      "ba_score": 4.42,
+      "architect_score": 4.41,
+      "critical_hallucinations": [],
+      "cost_tracking_ok": true
+    },
+    {
+      "scenario_id": "crm_saas",
+      "title": "PipelineHQ CRM",
+      "run_id": "9b415ef7-34c7-4d57-a1ab-4c9ba9ede2d9",
+      "status": "completed",
+      "validation_status": "passed",
+      "runtime_ms": 33866,
+      "total_tokens": 7305,
+      "total_cost_usd": "0.001903",
+      "schema_validation_ok": true,
+      "artifacts_ok": true,
+      "artifacts": [
+        "consultation_plan",
+        "shared_context",
+        "brd",
+        "user_stories",
+        "architecture_doc",
+        "database_schema",
+        "infrastructure_plan",
+        "consultation_package"
+      ],
+      "agent_usage": {
+        "planner": {
+          "prompt_version": "planner_v1",
+          "template_id": "planner_v1",
+          "model": "gpt-4o-mini",
+          "provider": "openai",
+          "prompt_tokens": 1376,
+          "completion_tokens": 299,
+          "total_tokens": 1675,
+          "estimated_cost_usd": "0.000386",
+          "execution_time_ms": 9137
+        },
+        "business_analyst": {
+          "prompt_version": "business_analyst_v1",
+          "template_id": "business_analyst_v1",
+          "model": "gpt-4o-mini",
+          "provider": "openai",
+          "prompt_tokens": 1787,
+          "completion_tokens": 1114,
+          "total_tokens": 2901,
+          "estimated_cost_usd": "0.000936",
+          "execution_time_ms": 18406
+        },
+        "system_architect": {
+          "prompt_version": "architect_v1",
+          "template_id": "architect_v1",
+          "model": "gpt-4o-mini",
+          "provider": "openai",
+          "prompt_tokens": 2347,
+          "completion_tokens": 382,
+          "total_tokens": 2729,
+          "estimated_cost_usd": "0.000581",
+          "execution_time_ms": 6218
+        }
+      },
+      "planner_categories": {
+        "domain_understanding": 5.0,
+        "complexity_analysis": 4.5,
+        "context_quality": 4.3,
+        "requirement_discovery": 4.3
+      },
+      "ba_categories": {
+        "functional_requirements": 4.5,
+        "non_functional_requirements": 4.65,
+        "user_stories": 4.5,
+        "acceptance_criteria": 4.05
+      },
+      "architect_categories": {
+        "technology_selection": 4.75,
+        "architecture_quality": 5.0,
+        "database_design": 4.2,
+        "scalability_planning": 4.2,
+        "security_considerations": 3.9
+      },
+      "planner_score": 4.53,
+      "ba_score": 4.42,
+      "architect_score": 4.41,
+      "critical_hallucinations": [],
+      "cost_tracking_ok": true
+    },
+    {
+      "scenario_id": "hospital_mgmt",
+      "title": "CareFlow Hospital Management",
+      "run_id": "bc0b01a9-188e-4522-867b-f16b0c2ef441",
+      "status": "completed",
+      "validation_status": "passed",
+      "runtime_ms": 36076,
+      "total_tokens": 7432,
+      "total_cost_usd": "0.001962",
+      "schema_validation_ok": true,
+      "artifacts_ok": true,
+      "artifacts": [
+        "consultation_plan",
+        "shared_context",
+        "brd",
+        "user_stories",
+        "architecture_doc",
+        "database_schema",
+        "infrastructure_plan",
+        "consultation_package"
+      ],
+      "agent_usage": {
+        "planner": {
+          "prompt_version": "planner_v1",
+          "template_id": "planner_v1",
+          "model": "gpt-4o-mini",
+          "provider": "openai",
+          "prompt_tokens": 1380,
+          "completion_tokens": 315,
+          "total_tokens": 1695,
+          "estimated_cost_usd": "0.000396",
+          "execution_time_ms": 9879
+        },
+        "business_analyst": {
+          "prompt_version": "business_analyst_v1",
+          "template_id": "business_analyst_v1",
+          "model": "gpt-4o-mini",
+          "provider": "openai",
+          "prompt_tokens": 1809,
+          "completion_tokens": 1105,
+          "total_tokens": 2914,
+          "estimated_cost_usd": "0.000934",
+          "execution_time_ms": 17946
+        },
+        "system_architect": {
+          "prompt_version": "architect_v1",
+          "template_id": "architect_v1",
+          "model": "gpt-4o-mini",
+          "provider": "openai",
+          "prompt_tokens": 2360,
+          "completion_tokens": 463,
+          "total_tokens": 2823,
+          "estimated_cost_usd": "0.000632",
+          "execution_time_ms": 8174
+        }
+      },
+      "planner_categories": {
+        "domain_understanding": 5.0,
+        "complexity_analysis": 4.5,
+        "context_quality": 4.3,
+        "requirement_discovery": 4.3
+      },
+      "ba_categories": {
+        "functional_requirements": 4.42,
+        "non_functional_requirements": 4.57,
+        "user_stories": 4.42,
+        "acceptance_criteria": 3.97
+      },
+      "architect_categories": {
+        "technology_selection": 4.68,
+        "architecture_quality": 5.0,
+        "database_design": 4.13,
+        "scalability_planning": 4.13,
+        "security_considerations": 3.83
+      },
+      "planner_score": 4.53,
+      "ba_score": 4.34,
+      "architect_score": 4.35,
+      "critical_hallucinations": [],
+      "cost_tracking_ok": true
+    }
+  ],
+  "worst_outputs": [
+    {
+      "scenario_id": "food_delivery",
+      "title": "CampusBite Food Delivery",
+      "run_id": "a6c672fb-b5bc-4c5d-a9b3-3a991c7f63a5",
+      "status": "completed",
+      "validation_status": "passed",
+      "runtime_ms": 284010,
+      "total_tokens": 7441,
+      "total_cost_usd": "0.001941",
+      "schema_validation_ok": true,
+      "artifacts_ok": true,
+      "artifacts": [
+        "consultation_plan",
+        "shared_context",
+        "brd",
+        "user_stories",
+        "architecture_doc",
+        "database_schema",
+        "infrastructure_plan",
+        "consultation_package"
+      ],
+      "agent_usage": {
+        "planner": {
+          "prompt_version": "planner_v1",
+          "template_id": "planner_v1",
+          "model": "gpt-4o-mini",
+          "provider": "openai",
+          "prompt_tokens": 1386,
+          "completion_tokens": 332,
+          "total_tokens": 1718,
+          "estimated_cost_usd": "0.000407",
+          "execution_time_ms": 8876
+        },
+        "business_analyst": {
+          "prompt_version": "business_analyst_v1",
+          "template_id": "business_analyst_v1",
+          "model": "gpt-4o-mini",
+          "provider": "openai",
+          "prompt_tokens": 1831,
+          "completion_tokens": 1113,
+          "total_tokens": 2944,
+          "estimated_cost_usd": "0.000942",
+          "execution_time_ms": 13495
+        },
+        "system_architect": {
+          "prompt_version": "architect_v1",
+          "template_id": "architect_v1",
+          "model": "gpt-4o-mini",
+          "provider": "openai",
+          "prompt_tokens": 2390,
+          "completion_tokens": 389,
+          "total_tokens": 2779,
+          "estimated_cost_usd": "0.000592",
+          "execution_time_ms": 261506
+        }
+      },
+      "planner_categories": {
+        "domain_understanding": 5.0,
+        "complexity_analysis": 4.5,
+        "context_quality": 4.3,
+        "requirement_discovery": 4.3
+      },
+      "ba_categories": {
+        "functional_requirements": 4.5,
+        "non_functional_requirements": 4.65,
+        "user_stories": 4.5,
+        "acceptance_criteria": 4.05
+      },
+      "architect_categories": {
+        "technology_selection": 4.75,
+        "architecture_quality": 5.0,
+        "database_design": 4.2,
+        "scalability_planning": 4.2,
+        "security_considerations": 3.9
+      },
+      "planner_score": 4.53,
+      "ba_score": 4.42,
+      "architect_score": 4.41,
+      "critical_hallucinations": [],
+      "cost_tracking_ok": true
+    },
+    {
+      "scenario_id": "crm_saas",
+      "title": "PipelineHQ CRM",
+      "run_id": "9b415ef7-34c7-4d57-a1ab-4c9ba9ede2d9",
+      "status": "completed",
+      "validation_status": "passed",
+      "runtime_ms": 33866,
+      "total_tokens": 7305,
+      "total_cost_usd": "0.001903",
+      "schema_validation_ok": true,
+      "artifacts_ok": true,
+      "artifacts": [
+        "consultation_plan",
+        "shared_context",
+        "brd",
+        "user_stories",
+        "architecture_doc",
+        "database_schema",
+        "infrastructure_plan",
+        "consultation_package"
+      ],
+      "agent_usage": {
+        "planner": {
+          "prompt_version": "planner_v1",
+          "template_id": "planner_v1",
+          "model": "gpt-4o-mini",
+          "provider": "openai",
+          "prompt_tokens": 1376,
+          "completion_tokens": 299,
+          "total_tokens": 1675,
+          "estimated_cost_usd": "0.000386",
+          "execution_time_ms": 9137
+        },
+        "business_analyst": {
+          "prompt_version": "business_analyst_v1",
+          "template_id": "business_analyst_v1",
+          "model": "gpt-4o-mini",
+          "provider": "openai",
+          "prompt_tokens": 1787,
+          "completion_tokens": 1114,
+          "total_tokens": 2901,
+          "estimated_cost_usd": "0.000936",
+          "execution_time_ms": 18406
+        },
+        "system_architect": {
+          "prompt_version": "architect_v1",
+          "template_id": "architect_v1",
+          "model": "gpt-4o-mini",
+          "provider": "openai",
+          "prompt_tokens": 2347,
+          "completion_tokens": 382,
+          "total_tokens": 2729,
+          "estimated_cost_usd": "0.000581",
+          "execution_time_ms": 6218
+        }
+      },
+      "planner_categories": {
+        "domain_understanding": 5.0,
+        "complexity_analysis": 4.5,
+        "context_quality": 4.3,
+        "requirement_discovery": 4.3
+      },
+      "ba_categories": {
+        "functional_requirements": 4.5,
+        "non_functional_requirements": 4.65,
+        "user_stories": 4.5,
+        "acceptance_criteria": 4.05
+      },
+      "architect_categories": {
+        "technology_selection": 4.75,
+        "architecture_quality": 5.0,
+        "database_design": 4.2,
+        "scalability_planning": 4.2,
+        "security_considerations": 3.9
+      },
+      "planner_score": 4.53,
+      "ba_score": 4.42,
+      "architect_score": 4.41,
+      "critical_hallucinations": [],
+      "cost_tracking_ok": true
+    },
+    {
+      "scenario_id": "hospital_mgmt",
+      "title": "CareFlow Hospital Management",
+      "run_id": "bc0b01a9-188e-4522-867b-f16b0c2ef441",
+      "status": "completed",
+      "validation_status": "passed",
+      "runtime_ms": 36076,
+      "total_tokens": 7432,
+      "total_cost_usd": "0.001962",
+      "schema_validation_ok": true,
+      "artifacts_ok": true,
+      "artifacts": [
+        "consultation_plan",
+        "shared_context",
+        "brd",
+        "user_stories",
+        "architecture_doc",
+        "database_schema",
+        "infrastructure_plan",
+        "consultation_package"
+      ],
+      "agent_usage": {
+        "planner": {
+          "prompt_version": "planner_v1",
+          "template_id": "planner_v1",
+          "model": "gpt-4o-mini",
+          "provider": "openai",
+          "prompt_tokens": 1380,
+          "completion_tokens": 315,
+          "total_tokens": 1695,
+          "estimated_cost_usd": "0.000396",
+          "execution_time_ms": 9879
+        },
+        "business_analyst": {
+          "prompt_version": "business_analyst_v1",
+          "template_id": "business_analyst_v1",
+          "model": "gpt-4o-mini",
+          "provider": "openai",
+          "prompt_tokens": 1809,
+          "completion_tokens": 1105,
+          "total_tokens": 2914,
+          "estimated_cost_usd": "0.000934",
+          "execution_time_ms": 17946
+        },
+        "system_architect": {
+          "prompt_version": "architect_v1",
+          "template_id": "architect_v1",
+          "model": "gpt-4o-mini",
+          "provider": "openai",
+          "prompt_tokens": 2360,
+          "completion_tokens": 463,
+          "total_tokens": 2823,
+          "estimated_cost_usd": "0.000632",
+          "execution_time_ms": 8174
+        }
+      },
+      "planner_categories": {
+        "domain_understanding": 5.0,
+        "complexity_analysis": 4.5,
+        "context_quality": 4.3,
+        "requirement_discovery": 4.3
+      },
+      "ba_categories": {
+        "functional_requirements": 4.42,
+        "non_functional_requirements": 4.57,
+        "user_stories": 4.42,
+        "acceptance_criteria": 3.97
+      },
+      "architect_categories": {
+        "technology_selection": 4.68,
+        "architecture_quality": 5.0,
+        "database_design": 4.13,
+        "scalability_planning": 4.13,
+        "security_considerations": 3.83
+      },
+      "planner_score": 4.53,
+      "ba_score": 4.34,
+      "architect_score": 4.35,
+      "critical_hallucinations": [],
+      "cost_tracking_ok": true
+    }
+  ],
+  "prompt_refinement_needed": false,
+  "scenarios": [
+    {
+      "scenario_id": "food_delivery",
+      "title": "CampusBite Food Delivery",
+      "run_id": "a6c672fb-b5bc-4c5d-a9b3-3a991c7f63a5",
+      "status": "completed",
+      "validation_status": "passed",
+      "runtime_ms": 284010,
+      "total_tokens": 7441,
+      "total_cost_usd": "0.001941",
+      "schema_validation_ok": true,
+      "artifacts_ok": true,
+      "artifacts": [
+        "consultation_plan",
+        "shared_context",
+        "brd",
+        "user_stories",
+        "architecture_doc",
+        "database_schema",
+        "infrastructure_plan",
+        "consultation_package"
+      ],
+      "agent_usage": {
+        "planner": {
+          "prompt_version": "planner_v1",
+          "template_id": "planner_v1",
+          "model": "gpt-4o-mini",
+          "provider": "openai",
+          "prompt_tokens": 1386,
+          "completion_tokens": 332,
+          "total_tokens": 1718,
+          "estimated_cost_usd": "0.000407",
+          "execution_time_ms": 8876
+        },
+        "business_analyst": {
+          "prompt_version": "business_analyst_v1",
+          "template_id": "business_analyst_v1",
+          "model": "gpt-4o-mini",
+          "provider": "openai",
+          "prompt_tokens": 1831,
+          "completion_tokens": 1113,
+          "total_tokens": 2944,
+          "estimated_cost_usd": "0.000942",
+          "execution_time_ms": 13495
+        },
+        "system_architect": {
+          "prompt_version": "architect_v1",
+          "template_id": "architect_v1",
+          "model": "gpt-4o-mini",
+          "provider": "openai",
+          "prompt_tokens": 2390,
+          "completion_tokens": 389,
+          "total_tokens": 2779,
+          "estimated_cost_usd": "0.000592",
+          "execution_time_ms": 261506
+        }
+      },
+      "planner_categories": {
+        "domain_understanding": 5.0,
+        "complexity_analysis": 4.5,
+        "context_quality": 4.3,
+        "requirement_discovery": 4.3
+      },
+      "ba_categories": {
+        "functional_requirements": 4.5,
+        "non_functional_requirements": 4.65,
+        "user_stories": 4.5,
+        "acceptance_criteria": 4.05
+      },
+      "architect_categories": {
+        "technology_selection": 4.75,
+        "architecture_quality": 5.0,
+        "database_design": 4.2,
+        "scalability_planning": 4.2,
+        "security_considerations": 3.9
+      },
+      "planner_score": 4.53,
+      "ba_score": 4.42,
+      "architect_score": 4.41,
+      "critical_hallucinations": [],
+      "cost_tracking_ok": true
+    },
+    {
+      "scenario_id": "hospital_mgmt",
+      "title": "CareFlow Hospital Management",
+      "run_id": "bc0b01a9-188e-4522-867b-f16b0c2ef441",
+      "status": "completed",
+      "validation_status": "passed",
+      "runtime_ms": 36076,
+      "total_tokens": 7432,
+      "total_cost_usd": "0.001962",
+      "schema_validation_ok": true,
+      "artifacts_ok": true,
+      "artifacts": [
+        "consultation_plan",
+        "shared_context",
+        "brd",
+        "user_stories",
+        "architecture_doc",
+        "database_schema",
+        "infrastructure_plan",
+        "consultation_package"
+      ],
+      "agent_usage": {
+        "planner": {
+          "prompt_version": "planner_v1",
+          "template_id": "planner_v1",
+          "model": "gpt-4o-mini",
+          "provider": "openai",
+          "prompt_tokens": 1380,
+          "completion_tokens": 315,
+          "total_tokens": 1695,
+          "estimated_cost_usd": "0.000396",
+          "execution_time_ms": 9879
+        },
+        "business_analyst": {
+          "prompt_version": "business_analyst_v1",
+          "template_id": "business_analyst_v1",
+          "model": "gpt-4o-mini",
+          "provider": "openai",
+          "prompt_tokens": 1809,
+          "completion_tokens": 1105,
+          "total_tokens": 2914,
+          "estimated_cost_usd": "0.000934",
+          "execution_time_ms": 17946
+        },
+        "system_architect": {
+          "prompt_version": "architect_v1",
+          "template_id": "architect_v1",
+          "model": "gpt-4o-mini",
+          "provider": "openai",
+          "prompt_tokens": 2360,
+          "completion_tokens": 463,
+          "total_tokens": 2823,
+          "estimated_cost_usd": "0.000632",
+          "execution_time_ms": 8174
+        }
+      },
+      "planner_categories": {
+        "domain_understanding": 5.0,
+        "complexity_analysis": 4.5,
+        "context_quality": 4.3,
+        "requirement_discovery": 4.3
+      },
+      "ba_categories": {
+        "functional_requirements": 4.42,
+        "non_functional_requirements": 4.57,
+        "user_stories": 4.42,
+        "acceptance_criteria": 3.97
+      },
+      "architect_categories": {
+        "technology_selection": 4.68,
+        "architecture_quality": 5.0,
+        "database_design": 4.13,
+        "scalability_planning": 4.13,
+        "security_considerations": 3.83
+      },
+      "planner_score": 4.53,
+      "ba_score": 4.34,
+      "architect_score": 4.35,
+      "critical_hallucinations": [],
+      "cost_tracking_ok": true
+    },
+    {
+      "scenario_id": "crm_saas",
+      "title": "PipelineHQ CRM",
+      "run_id": "9b415ef7-34c7-4d57-a1ab-4c9ba9ede2d9",
+      "status": "completed",
+      "validation_status": "passed",
+      "runtime_ms": 33866,
+      "total_tokens": 7305,
+      "total_cost_usd": "0.001903",
+      "schema_validation_ok": true,
+      "artifacts_ok": true,
+      "artifacts": [
+        "consultation_plan",
+        "shared_context",
+        "brd",
+        "user_stories",
+        "architecture_doc",
+        "database_schema",
+        "infrastructure_plan",
+        "consultation_package"
+      ],
+      "agent_usage": {
+        "planner": {
+          "prompt_version": "planner_v1",
+          "template_id": "planner_v1",
+          "model": "gpt-4o-mini",
+          "provider": "openai",
+          "prompt_tokens": 1376,
+          "completion_tokens": 299,
+          "total_tokens": 1675,
+          "estimated_cost_usd": "0.000386",
+          "execution_time_ms": 9137
+        },
+        "business_analyst": {
+          "prompt_version": "business_analyst_v1",
+          "template_id": "business_analyst_v1",
+          "model": "gpt-4o-mini",
+          "provider": "openai",
+          "prompt_tokens": 1787,
+          "completion_tokens": 1114,
+          "total_tokens": 2901,
+          "estimated_cost_usd": "0.000936",
+          "execution_time_ms": 18406
+        },
+        "system_architect": {
+          "prompt_version": "architect_v1",
+          "template_id": "architect_v1",
+          "model": "gpt-4o-mini",
+          "provider": "openai",
+          "prompt_tokens": 2347,
+          "completion_tokens": 382,
+          "total_tokens": 2729,
+          "estimated_cost_usd": "0.000581",
+          "execution_time_ms": 6218
+        }
+      },
+      "planner_categories": {
+        "domain_understanding": 5.0,
+        "complexity_analysis": 4.5,
+        "context_quality": 4.3,
+        "requirement_discovery": 4.3
+      },
+      "ba_categories": {
+        "functional_requirements": 4.5,
+        "non_functional_requirements": 4.65,
+        "user_stories": 4.5,
+        "acceptance_criteria": 4.05
+      },
+      "architect_categories": {
+        "technology_selection": 4.75,
+        "architecture_quality": 5.0,
+        "database_design": 4.2,
+        "scalability_planning": 4.2,
+        "security_considerations": 3.9
+      },
+      "planner_score": 4.53,
+      "ba_score": 4.42,
+      "architect_score": 4.41,
+      "critical_hallucinations": [],
+      "cost_tracking_ok": true
+    }
+  ],
+  "decision_code": 1,
+  "decision_label": "APPROVED FOR SPRINT 4"
+}

@@ -1,0 +1,28 @@
+.env
+**/.env
+**/.env.local
+.venv/
+**/.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+node_modules/
+.next/
+dist/
+coverage/
+htmlcov/
+
+# IDE / session artifacts
+terminals/
+agent-tools/
+mcps/
+
+# Optional experiment (not part of ConsultAI deploy)
+self-evaluating-rag/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+*.swp
+.idea/
+.vscode/

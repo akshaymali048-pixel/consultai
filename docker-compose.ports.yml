@@ -1,0 +1,24 @@
+# Port overrides when 5432/6379/8000/3000 are already in use on the host.
+# Usage: docker compose -f docker-compose.yml -f docker-compose.prod.yml -f docker-compose.ports.yml ...
+
+services:
+  postgres:
+    ports: !override
+      - "5434:5432"
+
+  redis:
+    ports: !override
+      - "6380:6379"
+
+  api:
+    ports: !override
+      - "8010:8000"
+
+  web:
+    ports: !override
+      - "3003:3000"
+    build:
+      args:
+        NEXT_PUBLIC_API_URL: ${NEXT_PUBLIC_API_URL:-http://localhost:8010/v1}
+    environment:
+      NEXT_PUBLIC_API_URL: ${NEXT_PUBLIC_API_URL:-http://localhost:8010/v1}

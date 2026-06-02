@@ -1,0 +1,15 @@
+# CONSULTAI Prompt Template Registry
+# Purpose: Default template resolution for PromptLoader (future).
+# Edit defaults here when promoting a new template_id to production.
+
+defaults:
+  planner: planner_v1
+  business_analyst: business_analyst_v1
+  system_architect: architect_v1
+  backend_lead: backend_v1
+  frontend_lead: frontend_v1
+  qa_lead: qa_v1
+  project_manager: pm_v1
+  cto_review: cto_v1
+
+profiles: {}

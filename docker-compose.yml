@@ -1,0 +1,113 @@
+# CONSULTAI — Local development stack
+# Purpose: Orchestrate PostgreSQL, Redis, ChromaDB, API, Worker, and Web for Phase 1.
+# Why: Single-command local environment matching production service boundaries.
+# Dependencies: Docker Engine 24+, Compose v2.
+# Future: docker-compose.prod.yml with TLS, resource limits, and external secrets.
+
+services:
+  postgres:
+    image: postgres:16-alpine
+    container_name: consultai-postgres
+    environment:
+      POSTGRES_USER: ${POSTGRES_USER:-consultai}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-consultai_dev_password}
+      POSTGRES_DB: ${POSTGRES_DB:-consultai}
+    ports:
+      - "5432:5432"
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U ${POSTGRES_USER:-consultai}"]
+      interval: 5s
+      timeout: 5s
+      retries: 5
+
+  redis:
+    image: redis:7-alpine
+    container_name: consultai-redis
+    ports:
+      - "6379:6379"
+    volumes:
+      - redis_data:/data
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 5s
+      timeout: 3s
+      retries: 5
+
+  chromadb:
+    image: chromadb/chroma:latest
+    container_name: consultai-chromadb
+    ports:
+      - "8001:8000"
+    volumes:
+      - chroma_data:/chroma/chroma
+    environment:
+      ANONYMIZED_TELEMETRY: "false"
+    profiles:
+      - full
+
+  api:
+    build:
+      context: .
+      dockerfile: backend/Dockerfile
+      target: api
+    container_name: consultai-api
+    env_file:
+      - .env
+    environment:
+      DATABASE_URL: postgresql+psycopg://${POSTGRES_USER:-consultai}:${POSTGRES_PASSWORD:-consultai_dev_password}@postgres:5432/${POSTGRES_DB:-consultai}
+      REDIS_URL: redis://redis:6379/0
+    ports:
+      - "8000:8000"
+    depends_on:
+      postgres:
+        condition: service_healthy
+      redis:
+        condition: service_healthy
+    command: ["uvicorn", "app.main:app", "--host", "0.0.0.0", "--port", "8000", "--reload"]
+    volumes:
+      - ./backend/app:/app/app:ro
+
+  worker:
+    build:
+      context: .
+      dockerfile: backend/Dockerfile
+      target: worker
+    container_name: consultai-worker
+    env_file:
+      - .env
+    environment:
+      DATABASE_URL: postgresql+psycopg://${POSTGRES_USER:-consultai}:${POSTGRES_PASSWORD:-consultai_dev_password}@postgres:5432/${POSTGRES_DB:-consultai}
+      REDIS_URL: redis://redis:6379/0
+    depends_on:
+      postgres:
+        condition: service_healthy
+      redis:
+        condition: service_healthy
+    command: ["python", "-m", "app.worker.main"]
+    volumes:
+      - ./backend/app:/app/app:ro
+
+  web:
+    build:
+      context: ./frontend
+      dockerfile: Dockerfile
+    container_name: consultai-web
+    env_file:
+      - .env
+    environment:
+      NEXT_PUBLIC_API_URL: http://localhost:8000/v1
+    ports:
+      - "3000:3000"
+    depends_on:
+      - api
+
+volumes:
+  postgres_data:
+  redis_data:
+  chroma_data:
+
+networks:
+  default:
+    name: consultai-network
